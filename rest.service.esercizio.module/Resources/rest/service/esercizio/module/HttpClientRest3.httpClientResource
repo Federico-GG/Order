@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jndi:namedResource xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:http="http://xsd.tns.tibco.com/bw/models/sharedresource/httpclient" xmlns:jndi="http://xsd.tns.tibco.com/amf/models/sharedresource/jndi" xmi:id="_k-La8W4SEfC-P7V7rAci6Q" name="rest.service.esercizio.module.HttpClientRest3" type="http:HttpClientConfiguration">
+  <jndi:configuration xsi:type="http:HttpClientConfiguration" xmi:id="_k-La8m4SEfC-P7V7rAci6Q" httpClientVersion="httpcomponents">
+    <tcpDetails xmi:id="_k-La824SEfC-P7V7rAci6Q" host="Salvatore-Imprevisti" port="8083"/>
+  </jndi:configuration>
+</jndi:namedResource>

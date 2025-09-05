@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://www.example.org/Esercizio3Schema/" targetNamespace="http://www.example.org/Esercizio3Schema/">
+              
+  
+  
+  
+  
+  <element name="Request" type="tns:requestType"/>
+              
+  
+  
+  
+  
+  <complexType name="requestType">
+                        	
+    
+    
+    
+    
+    <sequence>
+                                  		
+      
+      
+      
+      
+      <element name="Id" type="int"/>
+                                  		
+      
+      
+      
+      
+      <element name="Type" type="string"/>
+                                  		
+      
+      
+      
+      
+      <element name="Name" type="string"/>
+                                  		
+      
+      
+      
+      
+      <element name="Quantity" type="int"/>
+                                  	
+    
+    
+    
+    
+    </sequence>
+                        
+  
+  
+  
+  
+  </complexType>
+              
+  
+  
+  
+  
+  <element name="Response" type="float"/>
+          
+
+
+
+
+</schema>

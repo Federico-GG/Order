@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<wsdl:definitions xmlns:extns="http://www.example.org/Esercizio3Schema/" xmlns:tns="http://www.example.org/wsdl/1753353777720" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="soap3" targetNamespace="http://www.example.org/wsdl/1753353777720">
+  <wsdl:import location="../Schemas/Esercizio3Schema.xsd" namespace="http://www.example.org/Esercizio3Schema/"/>
+  <wsdl:types>
+    <xsd:schema elementFormDefault="unqualified" targetNamespace="http://www.example.org/wsdl/1753353777720">
+      <xsd:element name="operationRequest">
+        <xsd:complexType>
+          <xsd:sequence>
+          	<xsd:element name="Request" type="tns:OrderType" minOccurs="0" maxOccurs="unbounded"></xsd:element>
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="operationResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+                        <xsd:element name="Message" type="xsd:string"></xsd:element>
+                        <xsd:element name="Importo" type="xsd:float" minOccurs="0"
+          		maxOccurs="unbounded" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+    
+      <xsd:complexType name="OrderType">
+      	<xsd:sequence>
+      		<xsd:element name="id" type="xsd:int"></xsd:element>
+      		<xsd:element name="type" type="xsd:string"></xsd:element>
+      		<xsd:element name="name" type="xsd:string"></xsd:element>
+      		<xsd:element name="quantity" type="xsd:int"></xsd:element>
+      	</xsd:sequence>
+      </xsd:complexType>
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="operationRequest">
+    <wsdl:part element="tns:operationRequest" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="operationResponse">
+    <wsdl:part element="tns:operationResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:portType name="soap3">
+    <wsdl:operation name="operation">
+      <wsdl:input message="tns:operationRequest" name="Request"/>
+      <wsdl:output message="tns:operationResponse" name="Response"/>
+    </wsdl:operation>
+  </wsdl:portType>
+</wsdl:definitions>

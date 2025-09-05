@@ -1,0 +1,157 @@
+{
+  "swagger" : "2.0",
+  "info" : {
+    "version" : "1.0",
+    "title" : "Order",
+    "description" : "Order Management"
+  },
+  "host" : "Salvatore-Imprevisti:8081",
+  "basePath" : "/",
+  "schemes" : [ "http" ],
+  "paths" : {
+    "/order" : {
+      "post" : {
+        "summary" : "postOrder",
+        "description" : "postOrder",
+        "operationId" : "post-order",
+        "consumes" : [ "application/json" ],
+        "produces" : [ "application/json" ],
+        "parameters" : [ {
+          "name" : "body",
+          "in" : "body",
+          "description" : "",
+          "schema" : {
+            "$ref" : "#/definitions/Request"
+          },
+          "required" : true
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "a Response to be returned",
+            "schema" : {
+              "type" : "array",
+              "items" : {
+                "$ref" : "#/definitions/Response",
+                "uniqueItems" : false
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "definitions" : {
+    "Response" : {
+      "type" : "object",
+      "required" : [ "Rest3Out", "soap3Out", "message" ],
+      "properties" : {
+        "message" : {
+          "type" : "string"
+        },
+        "Item" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Item",
+            "uniqueItems" : false
+          }
+        },
+        "Rest3Out" : {
+          "$ref" : "#/definitions/rest3OutType"
+        },
+        "soap3Out" : {
+          "$ref" : "#/definitions/soap3OutType"
+        }
+      }
+    },
+    "Order" : {
+      "type" : "object",
+      "required" : [ "Type", "Quantity", "Id", "Name" ],
+      "properties" : {
+        "Id" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "Type" : {
+          "type" : "string"
+        },
+        "Name" : {
+          "type" : "string"
+        },
+        "Quantity" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      }
+    },
+    "Item" : {
+      "type" : "object",
+      "required" : [ "Company", "Country", "City", "OrderArray" ],
+      "properties" : {
+        "Company" : {
+          "type" : "string"
+        },
+        "City" : {
+          "type" : "string"
+        },
+        "Country" : {
+          "type" : "string"
+        },
+        "OrderArray" : {
+          "$ref" : "#/definitions/OrderArray"
+        }
+      }
+    },
+    "soap3OutType" : {
+      "type" : "object",
+      "required" : [ "Message", "Importo" ],
+      "properties" : {
+        "Message" : {
+          "type" : "string"
+        },
+        "Importo" : {
+          "type" : "number",
+          "format" : "float"
+        }
+      }
+    },
+    "Request" : {
+      "type" : "object",
+      "required" : [ "Company", "Country", "City" ],
+      "properties" : {
+        "Company" : {
+          "type" : "string"
+        },
+        "City" : {
+          "type" : "string"
+        },
+        "Country" : {
+          "type" : "string"
+        }
+      }
+    },
+    "rest3OutType" : {
+      "type" : "object",
+      "required" : [ "Message", "ModeOfTransport" ],
+      "properties" : {
+        "Message" : {
+          "type" : "string"
+        },
+        "ModeOfTransport" : {
+          "type" : "string"
+        }
+      }
+    },
+    "OrderArray" : {
+      "type" : "object",
+      "properties" : {
+        "Order" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Order",
+            "uniqueItems" : false
+          }
+        }
+      }
+    }
+  }
+}

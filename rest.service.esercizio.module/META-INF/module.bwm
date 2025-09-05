@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sca:composite xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:BW="http://xsd.tns.tibco.com/amf/models/sca/implementationtype/BW" xmlns:RESTbinding="http://www.tibco.com/RESTbinding/" xmlns:XMLSchema="http://www.w3.org/2001/XMLSchema" xmlns:axis2="http://xsd.tns.tibco.com/bw/models/binding/soap/axis2" xmlns:compositeext="http://schemas.tibco.com/amx/3.0/compositeext" xmlns:dataformat="http://ns.tibco.com/bw/palette/dataformat" xmlns:httpconnector="http://xsd.tns.tibco.com/bw/models/sharedresource/httpconnector" xmlns:jdbc="http://xsd.tns.tibco.com/amf/models/sharedresource/jdbc" xmlns:rest="http://xsd.tns.tibco.com/bw/models/binding/rest" xmlns:sca="http://www.osoa.org/xmlns/sca/1.0" xmlns:scact="http://xsd.tns.tibco.com/amf/models/sca/componentType" xmlns:scaext="http://xsd.tns.tibco.com/amf/models/sca/extensions" xmlns:wsdl_1753263858543="http://www.example.org/wsdl/1753263858543" xmlns:wsdl_1753353777720="http://www.example.org/wsdl/1753353777720" xmi:id="_4vUhEGFXEfCU1OasHLVfRg" targetNamespace="http://tns.tibco.com/bw/composite/rest.service.esercizio.module" name="rest.service.esercizio.module" compositeext:version="1.0.0" compositeext:formatVersion="2">
+  <sca:service xmi:id="_4Zl6wGYPEfCgqosvJtWKkQ" name="readxml" promote="ComponentReadXML/readxml">
+    <sca:interface.wsdl xmi:id="_4ZraUGYPEfCgqosvJtWKkQ" interface="http://xmlns.example.com/20250721105124PLT#wsdl.interface(readxml)" scaext:wsdlLocation="../Processes/rest/service/esercizio/module/ReadXML.bwp"/>
+    <scaext:binding xsi:type="rest:RestServiceBinding" xmi:id="_4Zxg8GYPEfCgqosvJtWKkQ" name="RestService1" path="/readxml" docBasePath="http://localhost:7777/rest.service.esercizio.module" docResourcePath="ReadXML" basePath="/" connector="rest.service.esercizio.module.OrderManagement" structuredData="true" technologyVersion="2.0" implementation="Service Descriptors/rest.service.esercizio.module.ReadXML-ReadXML.json">
+      <operation xmi:id="_4ZyvEGYPEfCgqosvJtWKkQ" operationName="post" nickname="post-readxml" httpMethod="POST" notes="postReadXML" responseStyle="element" requestStyle="element" outputPartName="item">
+        <clientFormat>json</clientFormat>
+        <clientRequestFormat>json</clientRequestFormat>
+      </operation>
+      <parameters xmi:id="_4aRQMGYPEfCgqosvJtWKkQ"/>
+      <advancedConfig xmi:id="_4Zxg8WYPEfCgqosvJtWKkQ" blockingQueueSize="8192"/>
+    </scaext:binding>
+    <scact:bindingAdjunct xmi:id="_4ZyvEWYPEfCgqosvJtWKkQ" bindingName="RestService1"/>
+  </sca:service>
+  <sca:service xmi:id="_A9qcUmh7EfCgZZvikb2s6w" name="soap3" promote="Componentsoap3/soap3">
+    <sca:interface.wsdl xmi:id="_A9qcVmh7EfCgZZvikb2s6w" interface="http://www.example.org/wsdl/1753353777720#wsdl.interface(soap3)" scaext:wsdlLocation="../Service%20Descriptors/soap3.wsdl"/>
+    <scaext:binding xsi:type="axis2:SOAPServiceBinding" xmi:id="_R2VCkGh7EfCgZZvikb2s6w" name="SOAPServiceBinding" targetNamespace="http://www.tibco.com/97dcf6b64c7d4c8c8bca5e8c433d6d18/SOAPServiceBinding" portTypeQName="wsdl_1753353777720:soap3" transportBindingType="HTTP" attachmentStyle="SwA" modelVersion="1.2.0" portTypeWSDLLocation="platform:/resource/rest.service.esercizio.module/Service%20Descriptors/soap3.wsdl">
+      <bindingType xmi:id="_R2k6MGh7EfCgZZvikb2s6w" style="DOCUMENT"/>
+      <inboundConfiguration xsi:type="axis2:HttpTransportConfiguration" xmi:id="_wkAQ0Gh7EfCgZZvikb2s6w" endpointURI="/SOAPServiceBinding/soap3/" httpConnector=""/>
+      <operationConfiguration xmi:id="_R2mIUGh7EfCgZZvikb2s6w" description="" operationName="operation" action="operation" actionNeeded="true">
+        <bindingType xmi:id="_R2mIUWh7EfCgZZvikb2s6w"/>
+        <messageConfiguration xmi:id="_R2mIUmh7EfCgZZvikb2s6w" messageQName="wsdl_1753353777720:operationRequest" wsdlLocation="platform:/resource/rest.service.esercizio.module/Service%20Descriptors/soap3.wsdl">
+          <messagePartConfigurations xsi:type="axis2:BodyPartConfiguration" xmi:id="_R2mIU2h7EfCgZZvikb2s6w" partName="parameters" partElementName="wsdl_1753353777720:operationRequest"/>
+        </messageConfiguration>
+        <messageConfiguration xmi:id="_R2mIVGh7EfCgZZvikb2s6w" messageQName="wsdl_1753353777720:operationResponse" messageDirection="OUTPUT" wsdlLocation="platform:/resource/rest.service.esercizio.module/Service%20Descriptors/soap3.wsdl">
+          <messagePartConfigurations xsi:type="axis2:BodyPartConfiguration" xmi:id="_R2mIVWh7EfCgZZvikb2s6w" partName="parameters" partElementName="wsdl_1753353777720:operationResponse"/>
+        </messageConfiguration>
+        <context xmi:id="_R2mIVmh7EfCgZZvikb2s6w">
+          <inputMapping xmi:id="_R2mIV2h7EfCgZZvikb2s6w"/>
+          <outputMapping xmi:id="_R2mIWGh7EfCgZZvikb2s6w" direction="OUTPUT" expression="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xA;&lt;xsl:stylesheet xmlns:xsl=&quot;http://www.w3.org/1999/XSL/Transform&quot; xmlns:bwserresp=&quot;http://www.tibco.com/namespaces/tnt/binding/soap/serviceresponse&quot; version=&quot;2.0&quot;>&lt;xsl:template name=&quot;ResponseContext&quot; match=&quot;/&quot;>&lt;bwserresp:ServiceResponseContext/>&lt;/xsl:template>&lt;/xsl:stylesheet>"/>
+        </context>
+      </operationConfiguration>
+    </scaext:binding>
+    <scact:bindingAdjunct xmi:id="_R2mIWWh7EfCgZZvikb2s6w" bindingName="SOAPServiceBinding">
+      <sca:property xmi:id="_XxknEGh9EfCgZZvikb2s6w" name="httpConnector" scaext:simpleValue="Property"/>
+    </scact:bindingAdjunct>
+  </sca:service>
+  <sca:service xmi:id="_lzomsG0qEfCNu_1zt01yaA" name="order" promote="ComponentOrder/order">
+    <sca:interface.wsdl xmi:id="_lz33QG0qEfCNu_1zt01yaA" interface="http://xmlns.example.com/20250730115013PLT#wsdl.interface(order)" scaext:wsdlLocation="../Processes/rest/soap/esercizio/Order.bwp"/>
+    <scaext:binding xsi:type="rest:RestServiceBinding" xmi:id="_l0EEgG0qEfCNu_1zt01yaA" name="RestService2" path="/order" docBasePath="http://localhost:7777/rest.service.esercizio.module" docResourcePath="Order" basePath="/" connector="rest.service.esercizio.module.OrderManagement" structuredData="true" technologyVersion="2.0" implementation="Service Descriptors/rest.soap.esercizio.Order-Order.json">
+      <operation xmi:id="_l0IV8G0qEfCNu_1zt01yaA" operationName="post" nickname="post-order" httpMethod="POST" notes="postOrder" responseStyle="array" requestStyle="element" outputPartName="item">
+        <clientFormat>json</clientFormat>
+        <clientRequestFormat>json</clientRequestFormat>
+      </operation>
+      <parameters xmi:id="_l1EKEG0qEfCNu_1zt01yaA"/>
+      <advancedConfig xmi:id="_l0EEgW0qEfCNu_1zt01yaA" blockingQueueSize="8192"/>
+    </scaext:binding>
+    <scact:bindingAdjunct xmi:id="_l0IV8W0qEfCNu_1zt01yaA" bindingName="RestService2"/>
+  </sca:service>
+  <sca:service xmi:id="_RA_a4HEfEfCWUtTvh_htlw" name="rest3service" promote="ComponentRest3/rest3service">
+    <sca:interface.wsdl xmi:id="_RA_a5HEfEfCWUtTvh_htlw" interface="http://xmlns.example.com/20250804123914PLT#wsdl.interface(resource)" scaext:wsdlLocation="../Processes/rest/service/esercizio/module/Rest3.bwp"/>
+    <scaext:binding xsi:type="rest:RestServiceBinding" xmi:id="_RBOrcHEfEfCWUtTvh_htlw" name="RestService" path="/resource" docBasePath="http://localhost:7777/rest.service.esercizio.module" docResourcePath="Resource" basePath="/" connector="" structuredData="true" technologyVersion="2.0" implementation="Service Descriptors/rest.service.esercizio.module.Rest3-Resource.json">
+      <operation xmi:id="_RBRHsHEfEfCWUtTvh_htlw" operationName="post" nickname="post-resource" httpMethod="POST" notes="postResource" responseStyle="array" requestStyle="array" outputPartName="item">
+        <clientFormat>json</clientFormat>
+        <clientRequestFormat>json</clientRequestFormat>
+      </operation>
+      <parameters xmi:id="_RBgYQHEfEfCWUtTvh_htlw"/>
+      <advancedConfig xmi:id="_RBOrcXEfEfCWUtTvh_htlw" blockingQueueSize="8192"/>
+    </scaext:binding>
+    <scact:bindingAdjunct xmi:id="_RBRHsXEfEfCWUtTvh_htlw" bindingName="RestService">
+      <sca:property xmi:id="_XwEWgIPtEfC_2fFCdF8xQA" name="connector" scaext:simpleValue="httpConnREST3"/>
+    </scact:bindingAdjunct>
+  </sca:service>
+  <sca:property xmi:id="_6dWwMGFXEfCU1OasHLVfRg" name="BW.DEPLOYMENTUNIT.TYPE" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_6dc20GFXEfCU1OasHLVfRg" name="BW.APPNODE.NAME" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_6dfTEGFXEfCU1OasHLVfRg" name="BW.DEPLOYMENTUNIT.NAME" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_6diWYGFXEfCU1OasHLVfRg" name="BW.HOST.NAME" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_6dlZsGFXEfCU1OasHLVfRg" name="BW.DOMAIN.NAME" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_6dodAGFXEfCU1OasHLVfRg" name="BW.DEPLOYMENTUNIT.VERSION" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_6dq5QGFXEfCU1OasHLVfRg" name="BW.APPSPACE.NAME" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_6dujoGFXEfCU1OasHLVfRg" name="BW.MODULE.VERSION" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_6dyOAGFXEfCU1OasHLVfRg" name="BW.MODULE.NAME" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_OkX7AGb5EfCVTtw_Sv7Fww" name="httpConnectorOrderM" type="httpconnector:HttpConnectorConfiguration" publicAccess="true" scalable="true"/>
+  <sca:property xmi:id="_RApwMGb5EfCVTtw_Sv7Fww" name="httpConnREST3" type="httpconnector:HttpConnectorConfiguration" publicAccess="true" scalable="true"/>
+  <sca:property xmi:id="_vM5yoGiJEfCgZZvikb2s6w" name="jdbcPropertySOAP" type="jdbc:JdbcDataSource" scaext:simpleValue="" publicAccess="true" scalable="true"/>
+  <sca:property xmi:id="_9rNFsGh9EfCgZZvikb2s6w" name="Property" type="httpconnector:HttpConnectorConfiguration" scaext:simpleValue="" publicAccess="true" scalable="true"/>
+  <sca:property xmi:id="_UDwIEGvLEfCrIuSA45lrBQ" name="dataFormatResourceProperty" type="dataformat:DataFormat" scaext:simpleValue="" publicAccess="true" scalable="true"/>
+  <sca:property xmi:id="_cBaJsG4REfC-P7V7rAci6Q" name="Rest3HostPort" type="XMLSchema:int" scaext:simpleValue="" publicAccess="true" scalable="true"/>
+  <sca:component xmi:id="_0Psj4GLzEfCITIYOljAYkw" name="Componenttestxml" compositeext:version="1.0.0.qualifier">
+    <scaext:implementation xsi:type="BW:BWComponentImplementation" xmi:id="_0Psj4WLzEfCITIYOljAYkw" processName="rest.service.esercizio.module.testxml" autoStart="false"/>
+  </sca:component>
+  <sca:component xmi:id="_4ZemAGYPEfCgqosvJtWKkQ" name="ComponentReadXML" compositeext:version="1.0.0.qualifier">
+    <scaext:implementation xsi:type="BW:BWComponentImplementation" xmi:id="_4ZemAWYPEfCgqosvJtWKkQ" processName="rest.service.esercizio.module.ReadXML" autoStart="false"/>
+    <sca:service xmi:id="_4ZhpUGYPEfCgqosvJtWKkQ" name="readxml">
+      <sca:interface.wsdl xmi:id="_4Zi3cGYPEfCgqosvJtWKkQ" interface="http://xmlns.example.com/20250721105124PLT#wsdl.interface(readxml)" scaext:wsdlLocation="../Processes/rest/service/esercizio/module/ReadXML.bwp"/>
+    </sca:service>
+  </sca:component>
+  <sca:component xmi:id="_KXwCAGbXEfCVTtw_Sv7Fww" name="ComponentProcess2" compositeext:version="1.0.0.qualifier">
+    <scaext:implementation xsi:type="BW:BWComponentImplementation" xmi:id="_KXwCAWbXEfCVTtw_Sv7Fww" processName="rest.service.esercizio.module.Process2" autoStart="false"/>
+  </sca:component>
+  <sca:component xmi:id="_rn84cGh5EfCgZZvikb2s6w" name="Componentsoap3" compositeext:version="1.0.0.qualifier">
+    <scaext:implementation xsi:type="BW:BWComponentImplementation" xmi:id="_rn84cWh5EfCgZZvikb2s6w" processName="rest.soap.esercizio.soap3"/>
+    <sca:service xmi:id="_A9qcUGh7EfCgZZvikb2s6w" name="soap3">
+      <sca:interface.wsdl xmi:id="_A9qcUWh7EfCgZZvikb2s6w" interface="http://www.example.org/wsdl/1753353777720#wsdl.interface(soap3)" scaext:wsdlLocation="../Service%20Descriptors/soap3.wsdl"/>
+    </sca:service>
+  </sca:component>
+  <sca:component xmi:id="_lzh5AG0qEfCNu_1zt01yaA" name="ComponentOrder" compositeext:version="1.0.0.qualifier">
+    <scaext:implementation xsi:type="BW:BWComponentImplementation" xmi:id="_lzh5AW0qEfCNu_1zt01yaA" processName="rest.soap.esercizio.Order"/>
+    <sca:service xmi:id="_lzmKcG0qEfCNu_1zt01yaA" name="order">
+      <sca:interface.wsdl xmi:id="_lznYkG0qEfCNu_1zt01yaA" interface="http://xmlns.example.com/20250730115013PLT#wsdl.interface(order)" scaext:wsdlLocation="../Processes/rest/soap/esercizio/Order.bwp"/>
+    </sca:service>
+  </sca:component>
+  <sca:component xmi:id="_RA5UQHEfEfCWUtTvh_htlw" name="ComponentRest3" compositeext:version="1.0.0.qualifier">
+    <scaext:implementation xsi:type="BW:BWComponentImplementation" xmi:id="_RA5UQXEfEfCWUtTvh_htlw" processName="rest.soap.esercizio.Rest3"/>
+    <sca:service xmi:id="_RA-z0HEfEfCWUtTvh_htlw" name="rest3service">
+      <sca:interface.wsdl xmi:id="_RA-z0XEfEfCWUtTvh_htlw" interface="http://xmlns.example.com/20250804123914PLT#wsdl.interface(resource)" scaext:wsdlLocation="../Processes/rest/service/esercizio/module/Rest3.bwp"/>
+    </sca:service>
+  </sca:component>
+</sca:composite>

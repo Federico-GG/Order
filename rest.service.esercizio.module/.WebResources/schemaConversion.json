@@ -1,0 +1,37 @@
+{"records": [
+    {
+        "jsonSchemaLocation": "/rest.service.esercizio.module/Service Descriptors/rest.service.esercizio.module.OrderManagement-OrderManagement.json",
+        "conversionType": "linked",
+        "xsdSchemaTargetNamespace": "http://www.example.org/Orders"
+    },
+    {
+        "jsonSchemaLocation": "/rest.service.esercizio.module/Service Descriptors/rest.service.esercizio.module.ReadXML-ReadXML.json",
+        "conversionType": "linked",
+        "xsdSchemaTargetNamespace": "http://www.example.org/RecipeXml"
+    },
+    {
+        "jsonSchemaLocation": "/rest.service.esercizio.module/Service Descriptors/rest.soap.esercizio.rest3-Resource.json",
+        "conversionType": "linked",
+        "xsdSchemaTargetNamespace": "http://www.example.org/schema/1753363758740"
+    },
+    {
+        "jsonSchemaLocation": "/rest.service.esercizio.module/Service Descriptors/rest.soap.esercizio.rest3-Resource.json",
+        "conversionType": "linked",
+        "xsdSchemaTargetNamespace": "http://ns.tibco.com/"
+    },
+    {
+        "jsonSchemaLocation": "/rest.service.esercizio.module/Service Descriptors/rest.soap.esercizio.Order-Order.json",
+        "conversionType": "linked",
+        "xsdSchemaTargetNamespace": "http://www.example.org/Orders"
+    },
+    {
+        "jsonSchemaLocation": "/rest.service.esercizio.module/Service Descriptors/rest.service.esercizio.module.Rest3-Resource.json",
+        "conversionType": "linked",
+        "xsdSchemaTargetNamespace": "http://www.example.org/schema/1753363758740"
+    },
+    {
+        "jsonSchemaLocation": "/rest.service.esercizio.module/Service Descriptors/rest.service.esercizio.module.Rest3-Resource.json",
+        "conversionType": "linked",
+        "xsdSchemaTargetNamespace": "http://www.tibco.com/namespaces/tnt/plugins/generalactivities/mapper/1754322722993"
+    }
+]}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jndi:namedResource xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dataformat="http://ns.tibco.com/bw/palette/dataformat" xmlns:jndi="http://xsd.tns.tibco.com/amf/models/sharedresource/jndi" xmlns:mapper_1753106581668="http://www.tibco.com/namespaces/tnt/plugins/generalactivities/mapper/1753106581668" xmi:id="_4KMVUWbqEfCVTtw_Sv7Fww" name="rest.service.esercizio.module.csvRender" type="dataformat:DataFormat">
+  <imports xmi:id="_6oyesGbqEfCVTtw_Sv7Fww" importType="http://www.w3.org/2001/XMLSchema" namespace="http://www.tibco.com/namespaces/tnt/plugins/generalactivities/mapper/1753106581668"/>
+  <jndi:configuration xsi:type="dataformat:DataFormat" xmi:id="_4KMVUmbqEfCVTtw_Sv7Fww" formatType="Fixed format" colSeparator="," colSeparatorParseRule="Treat all characters as entered as a single column separator string" lineSeparator="New Line" fillCharacter="Others" schemaElementQName="mapper_1753106581668:riga" lineLength="171" fieldOffsetsStr="numesercizio(0,20)&#xA;domanda(20,120)&#xA;risposta(125,170)">
+    <fieldOffsets xmi:id="_6pj6wGbqEfCVTtw_Sv7Fww" name="numesercizio" end="20"/>
+    <fieldOffsets xmi:id="_6pj6wWbqEfCVTtw_Sv7Fww" name="domanda" start="20" end="120"/>
+    <fieldOffsets xmi:id="_6pj6wmbqEfCVTtw_Sv7Fww" name="risposta" start="125" end="170"/>
+  </jndi:configuration>
+</jndi:namedResource>

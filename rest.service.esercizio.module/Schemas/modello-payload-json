@@ -1,0 +1,22 @@
+{
+    "Message": "msg",
+    "Company": "pavesi",
+    "City": "pavia",
+    "Country": "italia",
+    "OrderArray": {
+        "Order": [
+            {
+                "Id": 34,
+                "Type": "suppellettile",
+                "Name": "fermacarte",
+                "Quantity": 100
+            },
+            {
+                "Id": 34,
+                "Type": "suppellettile",
+                "Name": "fermacarte",
+                "Quantity": 100
+            }
+        ]
+    }
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<xsd:schema xmlns:tibex="http://www.tibco.com/bpel/2007/extensions" xmlns:tns="http://www.tibco.com/namespaces/tnt/plugins/generalactivities/mapper/1753106581668" xmlns:xsd="http://www.w3.org/2001/XMLSchema" targetNamespace="http://www.tibco.com/namespaces/tnt/plugins/generalactivities/mapper/1753106581668">
+    
+    
+  
+
+    <xsd:element name="domanda" type="xsd:string"></xsd:element>
+
+    <xsd:element name="risposta" type="xsd:string"></xsd:element>
+
+    <xsd:element name="numesercizio" type="xsd:string"></xsd:element>
+
+
+
+    <xsd:element name="mapper" type="tns:mapper"></xsd:element>
+
+    <xsd:complexType name="mapper">
+    	<xsd:sequence>
+    		<xsd:element name="riga" type="tns:rigaType" minOccurs="0" maxOccurs="unbounded"></xsd:element>
+    	</xsd:sequence>
+    </xsd:complexType>
+
+    <xsd:complexType name="rigaType">
+    	<xsd:sequence>
+    		<xsd:element ref="tns:numesercizio"></xsd:element>
+    		<xsd:element ref="tns:domanda"></xsd:element>
+    		<xsd:element ref="tns:risposta"></xsd:element>
+    	</xsd:sequence>
+    </xsd:complexType>
+
+    <xsd:element name="riga" type="tns:rigaType"></xsd:element>
+</xsd:schema>

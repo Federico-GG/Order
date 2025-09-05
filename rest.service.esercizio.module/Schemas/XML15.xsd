@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema" targetNamespace="http://www.example.org/XML15" xmlns:tns="http://www.example.org/XML15" elementFormDefault="qualified">
+
+    <element name="root" type="tns:rootType"></element>
+    
+
+    <complexType name="rootType">
+    	<sequence>
+    		<element name="elemento1" type="tns:aType"
+    			maxOccurs="unbounded" minOccurs="0">
+    		</element>
+    		<element name="elemento2" type="double" maxOccurs="unbounded" minOccurs="0"></element>
+    	</sequence> 
+    </complexType>
+
+    <complexType name="aType">
+    	<sequence>
+    		<element name="elemento3" type="double" maxOccurs="1" minOccurs="0"></element>
+    	</sequence>
+    </complexType>
+    
+    <complexType name="bType"></complexType>
+</schema>

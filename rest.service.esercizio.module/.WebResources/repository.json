@@ -1,0 +1,29 @@
+{
+    "records": [{
+        "name": "Cloud",
+        "items": [],
+        "url": "https://integration.cloud.tibco.com:443"
+    }],
+    "resources": [
+        {
+            "location": "Service Descriptors/rest.service.esercizio.module.OrderManagement-OrderManagement.json",
+            "type": "generated"
+        },
+        {
+            "location": "Service Descriptors/rest.service.esercizio.module.ReadXML-ReadXML.json",
+            "type": "generated"
+        },
+        {
+            "location": "Service Descriptors/rest.soap.esercizio.rest3-Resource.json",
+            "type": "generated"
+        },
+        {
+            "location": "Service Descriptors/rest.soap.esercizio.Order-Order.json",
+            "type": "generated"
+        },
+        {
+            "location": "Service Descriptors/rest.service.esercizio.module.Rest3-Resource.json",
+            "type": "generated"
+        }
+    ]
+}

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://www.example.org/RecipppXml" elementFormDefault="qualified" targetNamespace="http://www.example.org/RecipppXml">
+      
+  <element name="recipes" type="tns:recipesType"/>
+  <complexType name="recipesType">
+        	
+    <sequence>
+          		
+      <element maxOccurs="unbounded" minOccurs="0" name="recipe" type="tns:recipeType"/>
+          	
+    </sequence>
+        
+  </complexType>
+      
+  <complexType name="recipeType">
+        	
+    <sequence>
+          		
+      <element name="title" type="string"/>
+          		
+      <element maxOccurs="unbounded" minOccurs="0" name="ingredient" type="tns:ingredientType">
+    		</element>
+          		
+      <element name="preparation" type="tns:prepType"/>
+          		
+      <element name="comment" type="string"/>
+                  
+      <element name="nutrition" type="tns:nutritionType"/>
+              
+    </sequence>
+        
+  </complexType>
+      
+  <complexType name="ingredientType">
+        	
+    <sequence>
+          		
+      <element maxOccurs="unbounded" minOccurs="0" name="ingred" type="tns:ingredType"/>
+          	
+    </sequence>
+        	
+    <attribute name="name" type="string"/>
+        	
+    <attribute name="amount" type="float"/>
+        	
+    <attribute name="unit" type="string"/>
+        
+  </complexType>
+      
+    
+  <complexType name="prepType">
+        	
+    <sequence>
+          		
+      <element maxOccurs="unbounded" minOccurs="1" name="step" type="string"/>
+          	
+    </sequence>
+        
+  </complexType>
+      
+  <complexType name="ingredType">
+        	
+    <attribute name="name" type="string"/>
+        
+  </complexType>
+      
+  <complexType name="nutritionType">
+        	
+    <attribute name="calories" type="int" use="optional"/>
+        	
+    <attribute name="fat" type="int" use="optional"/>
+        	
+    <attribute name="carbohydrates" type="int" use="optional"/>
+        	
+    <attribute name="protein" type="int" use="optional"/>
+        
+  </complexType>
+  
+</schema>

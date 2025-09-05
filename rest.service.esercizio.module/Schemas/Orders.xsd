@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://www.example.org/Orders" elementFormDefault="qualified" targetNamespace="http://www.example.org/Orders">
+        
+  
+  <element name="Order" type="tns:OrderType"/>
+        
+    
+  
+  <complexType name="OrderType">
+            	
+    
+    <sequence>
+                		
+      
+      <element name="Id" type="int"/>
+                		
+      
+      <element name="Type" type="string"/>
+                		
+      
+      <element name="Name" type="string"/>
+                		
+      
+      <element name="Quantity" type="int"/>
+                	
+    
+    </sequence>
+            
+  
+  </complexType>
+        
+ 
+    
+    
+  
+  <complexType name="OrderArray">
+            	
+    
+    <sequence>
+                		
+      
+      <element maxOccurs="unbounded" minOccurs="0" ref="tns:Order"/>
+                	
+    
+    </sequence>
+            
+  
+  </complexType>
+        
+   
+  
+  <element name="OrderArray" type="tns:OrderArray"/>
+        
+    
+  
+  <element name="NewElement" type="string"/>
+        
+  
+  <element name="Company" type="string"/>
+        
+  
+  <element name="Country" type="string"/>
+        
+  
+  <element name="City" type="string"/>
+        
+  
+  <element name="Id" type="int"/>
+        
+  
+  <element name="quantity" type="int"/>
+        
+  
+  <element name="Type" type="string"/>
+        
+  
+  <element name="Name" type="string"/>
+        
+  
+  <element name="Request" type="tns:RequestType"/>
+        
+    
+  
+  <complexType name="RequestType">
+                
+    
+    <annotation>
+                    	
+      
+      <documentation>Post request</documentation>
+                    
+    
+    </annotation>
+                
+    
+    <sequence>
+                		
+      
+      <element name="Company" type="string"/>
+                		
+      
+      <element ref="tns:City"/>
+                		
+      
+      <element name="Country" type="string"/>
+                	
+    
+    </sequence>
+            
+  
+  </complexType>
+        
+    
+  
+  <element name="Response" type="tns:ResponseType"/>
+        
+    
+  
+  <complexType name="ItemType">
+                
+    
+    <annotation>
+                    	
+      
+      <documentation>Post response
+</documentation>
+                    
+    
+    </annotation>
+                
+    
+    <sequence>
+                    	
+      
+      <element name="Company" type="string"/>
+                    	
+      
+      <element ref="tns:City"/>
+                    	
+      
+      <element name="Country" type="string"/>
+                    	
+      
+      <element name="OrderArray" type="tns:OrderArray"/>
+                    
+    
+    </sequence>
+            
+  
+  </complexType>
+        
+  
+  <complexType name="ResponseType">
+            	
+    
+    <sequence>
+    	<element name="message" type="string" />
+    	<element maxOccurs="unbounded" minOccurs="0" ref="tns:Item" />
+    	<element name="Rest3Out" type="tns:rest3OutType"></element>
+    	<element name="soap3Out" type="tns:soap3OutType"></element>
+    </sequence>
+  </complexType>
+        
+  
+  <element name="Item" type="tns:ItemType"/>
+        
+  
+  <complexType name="ResponseArray">
+        
+    <sequence>
+            
+      <element maxOccurs="unbounded" minOccurs="0" name="Response" type="tns:ResponseType"/>
+          
+    </sequence>
+      
+  </complexType>
+        
+  
+  <element name="ResponseArray" type="tns:ResponseArray"/>
+    
+
+
+  <complexType name="rest3OutType">
+  	<sequence>
+  		<element name="Message" type="string"></element>
+  		<element name="ModeOfTransport" type="string"></element>
+  	</sequence>
+  </complexType>
+  <complexType name="soap3OutType">
+  	<sequence>
+  		<element name="Message" type="string"></element>
+  		<element name="Importo" type="float"></element>
+  	</sequence>
+  </complexType>
+</schema>

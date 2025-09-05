@@ -1,0 +1,78 @@
+{
+  "swagger" : "2.0",
+  "info" : {
+    "version" : "1.0",
+    "title" : "Resource",
+    "description" : "Resource service"
+  },
+  "host" : "localhost:8081",
+  "basePath" : "/",
+  "schemes" : [ "http" ],
+  "paths" : {
+    "/resource" : {
+      "post" : {
+        "summary" : "postResource",
+        "description" : "postResource",
+        "operationId" : "post-resource",
+        "consumes" : [ "application/json" ],
+        "produces" : [ "application/json" ],
+        "parameters" : [ {
+          "name" : "body",
+          "in" : "body",
+          "description" : "",
+          "schema" : {
+            "$ref" : "#/definitions/postRequest"
+          },
+          "required" : true
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "a postResponse to be returned",
+            "schema" : {
+              "$ref" : "#/definitions/postResponse"
+            }
+          }
+        }
+      }
+    }
+  },
+  "definitions" : {
+    "Response" : {
+      "type" : "object",
+      "required" : [ "Message", "ModeOfTransport" ],
+      "properties" : {
+        "Message" : {
+          "type" : "string"
+        },
+        "ModeOfTransport" : {
+          "type" : "string"
+        }
+      }
+    },
+    "postResponse" : {
+      "type" : "object",
+      "properties" : {
+        "Response" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response",
+            "uniqueItems" : false
+          }
+        }
+      }
+    },
+    "postRequest" : {
+      "type" : "object",
+      "required" : [ "date", "city" ],
+      "properties" : {
+        "city" : {
+          "type" : "string"
+        },
+        "date" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      }
+    }
+  }
+}

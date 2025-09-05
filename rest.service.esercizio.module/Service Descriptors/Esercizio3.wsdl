@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<wsdl:definitions xmlns:extns="http://www.example.org/Esercizio3Schema/" xmlns:tibex="http://www.tibco.com/bpel/2007/extensions" xmlns:tns="http://www.example.org/wsdl/1753263858543" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="Esercizio3" targetNamespace="http://www.example.org/wsdl/1753263858543">
+      
+  <wsdl:import location="../Schemas/Esercizio3Schema.xsd" namespace="http://www.example.org/Esercizio3Schema/"/>
+      
+  <wsdl:types>
+    		
+    <xsd:schema elementFormDefault="unqualified" targetNamespace="http://www.example.org/wsdl/1753263858543">
+      			
+      <xsd:element name="operationRequest">
+        				
+        <xsd:complexType>
+          					
+          <xsd:sequence>
+            						
+            <xsd:element name="id" type="xsd:integer"/>
+            						
+            <xsd:element name="type" type="xsd:string"/>
+            						
+            <xsd:element name="name" type="xsd:string"/>
+            						
+            <xsd:element name="quantity" type="xsd:integer"/>
+            					
+          </xsd:sequence>
+          				
+        </xsd:complexType>
+        			
+      </xsd:element>
+      			
+			
+      <xsd:element name="operationResponse">
+        				
+        <xsd:complexType>
+          					
+          <xsd:sequence>
+            						
+            <xsd:element name="out" type="xsd:string"/>
+            					
+          </xsd:sequence>
+          				
+        </xsd:complexType>
+        			
+      </xsd:element>
+      			
+			
+      <xsd:element name="operationRequest">
+        				
+        <xsd:complexType>
+          					
+          <xsd:sequence>
+            						
+            <xsd:element name="in" type="xsd:string"/>
+            					
+          </xsd:sequence>
+          				
+        </xsd:complexType>
+        			
+      </xsd:element>
+                  
+      <xsd:element name="operationRequest1">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="in" type="xsd:string"/>
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+                  
+      <xsd:element name="operationResponse1">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="out" type="xsd:string"/>
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+              
+    </xsd:schema>
+    	
+  </wsdl:types>
+  	
+	
+  <wsdl:message name="operationRequest">
+    		
+    <wsdl:part element="tns:operationRequest" name="parameters"/>
+    	
+  </wsdl:message>
+  	
+  <wsdl:message name="operationResponse">
+    		
+    <wsdl:part element="tns:operationResponse" name="parameters"/>
+    	
+  </wsdl:message>
+      
+  <wsdl:message name="operationRequest1">
+    <wsdl:part element="tns:operationRequest1" name="parameters"/>
+  </wsdl:message>
+      
+  <wsdl:message name="operationResponse1">
+    <wsdl:part element="tns:operationResponse1" name="parameters"/>
+  </wsdl:message>
+      
+  <wsdl:portType name="soap3" tibex:bw.rest.apipath=" soap3">
+    		
+    <wsdl:operation name="operation">
+      			
+      <wsdl:input message="tns:operationRequest" name="operationInput"/>
+      			
+      <wsdl:output message="tns:operationResponse" name="operationOutput"/>
+      		
+    </wsdl:operation>
+    	
+  </wsdl:portType>
+      
+  <wsdl:portType name="soap3">
+    <wsdl:operation name="operation">
+      <wsdl:input message="tns:operationRequest1" name="operationInput"/>
+      <wsdl:output message="tns:operationResponse1" name="operationOutput"/>
+    </wsdl:operation>
+  </wsdl:portType>
+  
+</wsdl:definitions>

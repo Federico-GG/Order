@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://www.example.org/schema/1753363758740" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" elementFormDefault="unqualified" targetNamespace="http://www.example.org/schema/1753363758740">
+              
+  
+  
+  
+  
+  
+  <element name="postRequest">
+                            
+    
+    
+    
+    
+    
+    <complexType>
+                                          
+      
+      
+      
+      
+      
+      <sequence>
+                                                      	
+        
+        
+        
+        
+        
+        <element name="city" type="string"/>
+                                                      	
+        
+        
+        
+        
+        
+        <element name="date" type="int"/>
+                                                      
+      
+      
+      
+      
+      
+      </sequence>
+                                        
+    
+    
+    
+    
+    
+    </complexType>
+                          
+  
+  
+  
+  
+  
+  </element>
+             
+
+
+ 
+  
+   
+    
+
+    
+  
+  
+  
+  
+  
+  <element name="postResponse" type="tns:operationRespType"/>
+                
+  
+  
+  
+  
+  
+  <complexType name="operationRespType">
+                            	
+    
+    
+    
+    
+    
+    <sequence>
+                                        		
+      
+      
+      
+      
+      
+      <element maxOccurs="unbounded" minOccurs="0" name="Response" type="tns:ResponseType"/>
+                                        	
+    
+    
+    
+    
+    
+    </sequence>
+                            
+  
+  
+  
+  
+  
+  </complexType>
+                
+  
+  
+  
+  
+  
+  <complexType name="ResponseType">
+                            	
+    
+    
+    
+    
+    
+    <sequence>
+                                        		
+      
+      
+      
+      
+      
+      <element name="Message" type="string"/>
+                                        		
+      
+      
+      
+      
+      
+      <element name="ModeOfTransport" type="string"/>
+                                        	
+    
+    
+    
+    
+    
+    </sequence>
+                            
+  
+  
+  
+  
+  
+  </complexType>
+            
+    
+  
+  
+  
+  
+  <complexType name="operationRespTypeArray">
+                    
+    
+    
+    
+    <sequence>
+                              
+      
+      
+      
+      <element maxOccurs="unbounded" minOccurs="0" name="operationRespType" type="tns:operationRespType"/>
+                            
+    
+    
+    
+    </sequence>
+                  
+  
+  
+  
+  </complexType>
+              
+  
+  
+  
+  
+  <element name="operationRespTypeArray" type="tns:operationRespTypeArray"/>
+          
+
+    
+  
+  
+  <element name="post1Request">
+            
+    
+    <complexType>
+                  
+      
+      <sequence>
+                        
+        
+        <element name="in" type="string"/>
+                      
+      
+      </sequence>
+                
+    
+    </complexType>
+          
+  
+  </element>
+      
+    
+  
+  <element name="operationRequest">
+        
+    <complexType>
+            
+      <sequence>
+                
+        <element name="in" type="string"/>
+              
+      </sequence>
+          
+    </complexType>
+      
+  </element>
+    
+    
+  <complexType name="stringArray">
+    <sequence>
+      <element maxOccurs="unbounded" minOccurs="0" name="string" type="string"/>
+    </sequence>
+  </complexType>
+      
+  <element name="stringArray" type="tns:stringArray"/>
+  
+</schema>

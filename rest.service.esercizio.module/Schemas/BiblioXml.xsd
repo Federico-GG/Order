@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://www.example.org/BiblioXml" targetNamespace="http://www.example.org/BiblioXml" elementFormDefault="qualified">
+
+    <element name="biblioteca" type="tns:BiblioType"></element>
+    
+    <complexType name="BiblioType">
+    	<sequence>
+    		<element name="libro" type="tns:LibroType" minOccurs="0" maxOccurs="unbounded"></element>
+    	</sequence>
+    </complexType>
+
+    <complexType name="LibroType">
+    	<sequence>
+    		<element name="titolo" type="string"></element>
+    		<element name="autore" type="tns:AutoreType" minOccurs="1"
+    			maxOccurs="5">
+    		</element>
+    		<element name="copie" type="tns:CopieType"></element>
+    		<element name="editore" type="string"></element>
+    		<element name="pagine" type="int"></element>
+    	</sequence>
+    	<attribute name="anno" type="int"></attribute>
+    </complexType>
+    
+    <complexType name="AutoreType">
+    	<sequence>
+    		<element name="cognome" type="string"></element>
+    		<element name="nome" type="string" minOccurs="0" maxOccurs="5"></element>
+    	</sequence>
+    </complexType>
+    
+    <complexType name="CopieType">
+    	<sequence>
+    		<element name="scaffale" type="string" minOccurs="0" maxOccurs="unbounded"></element>
+    	</sequence>
+    </complexType>
+
+    <element name="Request" type="tns:RequestType"></element>
+
+    <complexType name="RequestType">
+    	<sequence>
+    		<element ref="tns:biblioteca" minOccurs="0" maxOccurs="unbounded"></element>
+    	</sequence>
+    </complexType>
+</schema>

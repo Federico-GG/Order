@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jndi:namedResource xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dataformat="http://ns.tibco.com/bw/palette/dataformat" xmlns:jndi="http://xsd.tns.tibco.com/amf/models/sharedresource/jndi" xmlns:rest3PostOut="http://www.example.org/rest3PostOut" xmi:id="_2qAKYWvLEfCrIuSA45lrBQ" name="rest.service.esercizio.module.res3PostOut" type="dataformat:DataFormat">
+  <imports xmi:id="_ejwtsGvMEfCrIuSA45lrBQ" importType="http://www.w3.org/2001/XMLSchema" namespace="http://ns.tibco.com/bw/palette/dataformat/babc977b-401b-450e-9693-1b6eda699ab6"/>
+  <imports xmi:id="_yOBR0GvMEfCrIuSA45lrBQ" importType="http://www.w3.org/2001/XMLSchema" namespace="http://www.example.org/rest3PostOut"/>
+  <jndi:configuration xsi:type="dataformat:DataFormat" xmi:id="_2qAKYmvLEfCrIuSA45lrBQ" formatType="Delimiter separated" colSeparator="," colSeparatorParseRule="Treat all characters as entered as a single column separator string" lineSeparator="Forward Slash" fillCharacter="Space" schemaElementQName="rest3PostOut:oggetto" fieldOffsetsStr="Messaggio(0,0)&#xA;MoT(0,0)">
+    <fieldOffsets xmi:id="_ySJj4GvMEfCrIuSA45lrBQ" name="Messaggio"/>
+    <fieldOffsets xmi:id="_ySJj4WvMEfCrIuSA45lrBQ" name="MoT"/>
+  </jndi:configuration>
+</jndi:namedResource>

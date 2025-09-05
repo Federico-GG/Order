@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<wsdl:definitions xmlns:extns="http://www.example.org/schema/1753363758740" xmlns:tns="http://www.example.org/wsdl/1753363758695" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="rest3" targetNamespace="http://www.example.org/wsdl/1753363758695">
+              
+  
+  
+  
+  
+  
+  <wsdl:import namespace="http://www.example.org/schema/1753363758740"/>
+              
+  
+  
+  
+  
+  
+  <wsdl:message name="postRequest">
+                            
+    
+    
+    
+    
+    
+    <wsdl:part element="extns:postRequest" name="parameters"/>
+                          
+  
+  
+  
+  
+  
+  </wsdl:message>
+              
+  
+  
+  
+  
+  
+  <wsdl:message name="postResponse">
+                            
+    
+    
+    
+    
+    
+    <wsdl:part element="extns:postResponse" name="parameters"/>
+                          
+  
+  
+  
+  
+  
+  </wsdl:message>
+              
+  
+    
+  
+  
+          
+    
+      
+  
+  
+  <wsdl:portType name="rest3PortType">
+                            
+    
+    
+    
+    
+    
+    <wsdl:operation name="post">
+                                          
+      
+      
+      
+      
+      
+      <wsdl:input message="tns:postRequest" name="operationInput"/>
+                                          
+      
+      
+      
+      
+      
+      <wsdl:output message="tns:postResponse" name="operationOutput"/>
+                                        
+    
+    
+    
+    
+    
+    </wsdl:operation>
+                          
+  
+        
+    
+    
+                
+        
+        
+  
+  
+  </wsdl:portType>
+            
+
+
+
+
+
+</wsdl:definitions>

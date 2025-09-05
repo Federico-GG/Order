@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://www.example.org/modello-conversione-payloadResource/" elementFormDefault="qualified" targetNamespace="http://www.example.org/modello-conversione-payloadResource/">
+       
+    
+  
+  <element name="msg" type="string"/>
+        
+  
+  <element name="company" type="string"/>
+        
+  
+  <element name="city" type="string"/>
+        
+  
+  <element name="country" type="string"/>
+        
+  
+  <simpleType name="string">
+            	
+    
+    <restriction base="string"/>
+            
+  
+  </simpleType>
+        
+  
+  <element name="order" type="tns:ordertype"/>
+        
+  
+  <complexType name="ordertype">
+            	
+    
+    <sequence>
+                		
+      
+      <element maxOccurs="1" minOccurs="0" name="id" type="int"/>
+                		
+      
+      <element maxOccurs="1" minOccurs="0" name="type" type="string">
+    		</element>
+                		
+      
+      <element maxOccurs="1" minOccurs="0" name="name" type="string">
+    		</element>
+                		
+      
+      <element maxOccurs="1" minOccurs="0" name="quantity" type="int"/>
+                	
+    
+    </sequence>
+            
+  
+  </complexType>
+        
+  
+  <complexType name="orderArrayType">
+            	
+    
+    <sequence>
+                		
+      
+      <element maxOccurs="unbounded" minOccurs="0" name="order" type="tns:ordertype"/>
+                	
+    
+    </sequence>
+            
+  
+  </complexType>
+        
+    
+  
+  <element name="orderArray" type="tns:orderArrayType"/>
+        
+   
+
+    
+  
+  <complexType name="bohType">
+            	
+    
+    <sequence>
+                		
+      
+      <element name="company" type="string"/>
+                		
+      
+      <element name="city" type="string"/>
+                		
+            
+      <element name="orderArray" type="tns:orderArrayType"/>
+                  
+      <element name="country" type="string"/>
+                		
+          	
+    
+    </sequence>
+            
+  
+  </complexType>
+        
+  
+  <element name="NewElement" type="string"/>
+        
+  
+  <element name="boh" type="tns:bohType"/>
+    
+
+</schema>

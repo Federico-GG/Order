@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://www.example.org/RecipeXml" elementFormDefault="qualified" targetNamespace="http://www.example.org/RecipeXml">
+      
+  <element name="Request" type="tns:RequestType"/>
+      
+  <complexType name="RequestType">
+        	
+    <sequence>
+          		
+      <element name="recipes" type="tns:RecipesType"/>
+          	
+    </sequence>
+        
+  </complexType>
+      
+  <complexType name="RecipesType">
+        	
+    <sequence>
+          		
+      <element maxOccurs="unbounded" minOccurs="0" name="recipe" type="tns:RecipeType"/>
+          	
+    </sequence>
+        
+  </complexType>
+      
+  <complexType name="RecipeType">
+        	
+    <sequence>
+          		
+      <element name="title" type="string"/>
+          		
+      <element maxOccurs="unbounded" minOccurs="0" name="ingredient" type="tns:IngredientType">
+    		</element>
+          		
+      <element name="preparation" type="tns:PrepType"/>
+          		
+      <element name="comment" type="string"/>
+                  
+      <element name="nutrition" type="tns:NutritionType"/>
+              
+    </sequence>
+        
+  </complexType>
+      
+  <complexType name="IngredientType">
+        	
+    <sequence>
+          		
+      <element maxOccurs="unbounded" minOccurs="0" name="ingred" type="tns:IngredType"/>
+          	
+    </sequence>
+        	
+    <attribute name="name" type="string"/>
+        	
+    <attribute name="amount" type="float"/>
+        	
+    <attribute name="unit" type="string"/>
+        
+  </complexType>
+      
+    
+  <complexType name="PrepType">
+        	
+    <sequence>
+          		
+      <element maxOccurs="unbounded" minOccurs="1" name="step" type="string"/>
+          	
+    </sequence>
+        
+  </complexType>
+      
+  <complexType name="IngredType">
+        	
+    <attribute name="name" type="string"/>
+        
+  </complexType>
+      
+  <complexType name="NutritionType">
+        	
+    <attribute name="calories" type="int" use="optional"/>
+        	
+    <attribute name="fat" type="int" use="optional"/>
+        	
+    <attribute name="carbohydrates" type="int" use="optional"/>
+        	
+    <attribute name="protein" type="int" use="optional"/>
+        
+  </complexType>
+  
+</schema>
